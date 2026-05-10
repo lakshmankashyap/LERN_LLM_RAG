@@ -1,0 +1,21 @@
+# ChromaDB persisted index (rebuild with ingest.py)
+chroma_db/
+
+# PDF files (too large / private — add your own locally)
+pdfs/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Env / secrets
+.env
+*.env
